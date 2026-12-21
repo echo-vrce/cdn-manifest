@@ -1,0 +1,114 @@
+name: Validate manifest.json
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate manifest.json
+        run: |
+          python3 - <<'PY'
+          import json
+          import re
+          import sys
+
+          RESERVED_WIN = {
+              "CON", "PRN", "AUX", "NUL",
+              *(f"COM{i}" for i in range(1, 10)),
+              *(f"LPT{i}" for i in range(1, 10)),
+          }
+          RESERVED_SEGS = {".git", ".tmp", ".uploads"}
+          SHA256_RE = re.compile(r"^[0-9a-fA-F]{64}$")
+
+          def no_duplicate_keys(pairs):
+              obj = {}
+              for k, v in pairs:
+                  if k in obj:
+                      raise ValueError(f"Duplicate JSON key: {k!r}")
+                  obj[k] = v
+              return obj
+
+          errors = []
+
+          try:
+              with open("manifest.json", "r", encoding="utf-8") as f:
+                  data = json.load(f, object_pairs_hook=no_duplicate_keys)
+          except Exception as e:
+              print(f"::error file=manifest.json::Invalid JSON: {e}")
+              sys.exit(1)
+
+          if not isinstance(data, dict):
+              errors.append("Root value must be a JSON object")
+          else:
+              unknown_root = set(data.keys()) - {"version", "files"}
+              if unknown_root:
+                  errors.append(f"Unexpected top-level key(s): {sorted(unknown_root)}")
+
+              if "version" in data and (not isinstance(data["version"], int) or isinstance(data["version"], bool)):
+                  errors.append("'version' must be an integer")
+
+              files = data.get("files")
+              if not isinstance(files, dict):
+                  errors.append("'files' must be a JSON object mapping paths to entries")
+              else:
+                  seen_lower = {}
+                  for path, entry in files.items():
+                      # Path validation (matches src/staging.rs sanitize_rel_path)
+                      if not isinstance(path, str) or not path.strip():
+                          errors.append(f"Invalid empty path: {path!r}")
+                          continue
+                      if path != path.strip():
+                          errors.append(f"Path has leading/trailing whitespace: {path!r}")
+                      if path.startswith("/") or path.endswith("/"):
+                          errors.append(f"Path must not start or end with '/': {path!r}")
+                      if any(ch in path for ch in ("\\", ":", "\x00")) or any(ord(c) < 32 for c in path):
+                          errors.append(f"Path contains forbidden/control characters: {path!r}")
+
+                      for seg in path.split("/"):
+                          if seg in ("", ".", ".."):
+                              errors.append(f"Path {path!r} contains invalid segment {seg!r}")
+                          if seg.lower() in RESERVED_SEGS:
+                              errors.append(f"Path {path!r} uses reserved segment {seg!r}")
+                          if seg.split(".")[0].upper() in RESERVED_WIN:
+                              errors.append(f"Path {path!r} uses Windows reserved filename {seg!r}")
+
+                      low = path.lower()
+                      if low in seen_lower:
+                          errors.append(f"Case-insensitive path collision on Windows: {seen_lower[low]!r} vs {path!r}")
+                      seen_lower[low] = path
+
+                      # Entry validation (matches src/manifest.rs ManifestEntry)
+                      if isinstance(entry, str):
+                          sha = entry.strip()
+                      elif isinstance(entry, dict):
+                          unknown = set(entry.keys()) - {"sha256", "notes"}
+                          if unknown:
+                              errors.append(f"Path {path!r} has unexpected field(s): {sorted(unknown)}")
+                          sha = entry.get("sha256")
+                          if not isinstance(sha, str):
+                              errors.append(f"Path {path!r} is missing string field 'sha256'")
+                              continue
+                          sha = sha.strip()
+                          if "notes" in entry and entry["notes"] is not None and not isinstance(entry["notes"], str):
+                              errors.append(f"Path {path!r} has non-string 'notes'")
+                      else:
+                          errors.append(f"Path {path!r} must be a sha256 string or {{sha256, notes}} object")
+                          continue
+
+                      if not SHA256_RE.match(sha):
+                          errors.append(f"Path {path!r} has invalid SHA-256 (must be 64 hex chars): {sha!r}")
+
+          if errors:
+              for err in errors:
+                  print(f"::error file=manifest.json::{err}")
+              sys.exit(1)
+
+          print(f"manifest.json is valid ({len(data['files'])} file(s)).")
+          PY
