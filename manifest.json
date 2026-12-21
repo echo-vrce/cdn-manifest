@@ -9,26 +9,30 @@
       "sha256": "fc2eedeacc50d9ddf751e21914bb4188660cf5e79ce48aab24b84e757f4b543c"
     },
     "quest/base/evr-quest.apk": {
-      "sha256": "d50ad728b2f71d8dbb1f0dcdcc150122e25699327f16ab98ca9e7c838a2fe4fc"
+      "sha256": "42e93da59802fe0a8615721d553644f672dda6e8815fda49c7c59d625b8e876c"
     },
     "quest/base/echovr-data-addon-1.zip": {
-      "sha256": "44f095f224207ca16a0028ca1137556e5b23b9ac335355a01b35814bfa5c8872"
+      "sha256": "8843010db5764276052de738a9fde8ec752bee3dc562a61214d6691475825ea2"
     },
     "pc/dev/xmas-arena-wing.kfclvl": {
       "sha256": "062bc5f22942f92e9cee0abdade5e3947c1565cadb6d6b9d1dfb764a7668fd00",
       "notes": "Christmas lobby, arena wing (PC)"
     },
     "pc/dev/xmas.kfclvl": {
-      "sha256": "19d6a83057311785bb956680ec713fa36275684ed4669552a39b701f801ffe7d",
-      "notes": "Christmas lobby (PC)"
+      "sha256": "daad6342780dc0848d52490952c0dfaf4b9861c30e4d6d2441c516f4fc6e4d89",
+      "notes": "Christmas lobby (PC): main screen without the white wash, frost dimmed"
     },
     "pc/dev/cosmetics.zip": {
       "sha256": "d525b05261c26ec46ac760db2d49b4820a7b83089c80aa0753e3588342cc357d",
       "notes": "Cosmetics: Lone Echo chassis, item fixes (PC)"
     },
     "pc/dev/posters.zip": {
-      "sha256": "1b2d5451aa3bbbb3830b1bca37d9425e649e08cd5051b4535de27c97a6d58af5",
-      "notes": "Lobby posters (PC)"
+      "sha256": "ece69520eae1cbb6415db0b5998e52d4c000fe3d7e81e4be71d2e4ec07bb9992",
+      "notes": "Lobby posters (PC): Echo Combat main poster on every lobby board"
+    },
+    "pc/dev/posters-xmas.zip": {
+      "sha256": "d82942f093b7f23c8ae8f4e923e248c3bfe7c0407a131fbfb214086f024cbcff",
+      "notes": "Christmas lobby wall posters with frost (PC, runtime 0.10.9+; older builds skip it)"
     }
   }
 }
