@@ -8,6 +8,9 @@
     "quest/base/_data.zip": {
       "sha256": "fc2eedeacc50d9ddf751e21914bb4188660cf5e79ce48aab24b84e757f4b543c"
     },
+    "quest/base/echostore.apk": {
+      "sha256": "21c7dc914dba2fa44f8daf019aedffa4a17e14186283ef05805217fc80d30eaf"
+    },
     "quest/base/evr-quest.apk": {
       "sha256": "42e93da59802fe0a8615721d553644f672dda6e8815fda49c7c59d625b8e876c"
     },
