@@ -4,6 +4,15 @@
     "randomDownloadTestFile": {
       "sha256": "a65b9a800a6bb68b4a3cd8c0f584d9c3dd40309265ca93335a96c8cfa8c22e1a",
       "notes": "2 MiB mirror speed test file for EchoVR Launcher"
+    },
+    "quest/base/_data.zip": {
+      "sha256": "fc2eedeacc50d9ddf751e21914bb4188660cf5e79ce48aab24b84e757f4b543c"
+    },
+    "quest/base/evr-quest.apk": {
+      "sha256": "d50ad728b2f71d8dbb1f0dcdcc150122e25699327f16ab98ca9e7c838a2fe4fc"
+    },
+    "quest/base/echovr-data-addon-1.zip": {
+      "sha256": "44f095f224207ca16a0028ca1137556e5b23b9ac335355a01b35814bfa5c8872"
     }
   }
 }
