@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "files": {
+    "randomDownloadTestFile": {
+      "sha256": "REPLACE_WITH_64_CHAR_SHA256_OR_KEEP_PROTECTED",
+      "notes": "2 MiB mirror speed test file for EchoVR Launcher"
+    }
+  }
+}
