@@ -22,8 +22,8 @@
       "notes": "Christmas lobby, arena wing (PC)"
     },
     "pc/dev/xmas.kfclvl": {
-      "sha256": "daad6342780dc0848d52490952c0dfaf4b9861c30e4d6d2441c516f4fc6e4d89",
-      "notes": "Christmas lobby (PC): main screen without the white wash, frost dimmed"
+      "sha256": "928efddde9396182c6495c1dc7577e326a56e89371840c03f9fe0339af6bd61e",
+      "notes": "Christmas lobby (PC): no empty draws (Radeon GPU hang)"
     },
     "pc/dev/cosmetics.zip": {
       "sha256": "d525b05261c26ec46ac760db2d49b4820a7b83089c80aa0753e3588342cc357d",
