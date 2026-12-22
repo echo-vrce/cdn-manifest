@@ -36,6 +36,26 @@
     "pc/dev/posters-xmas.zip": {
       "sha256": "d82942f093b7f23c8ae8f4e923e248c3bfe7c0407a131fbfb214086f024cbcff",
       "notes": "Christmas lobby wall posters with frost (PC, runtime 0.10.9+; older builds skip it)"
+    },
+    "quest/dev/content-combat.zip": {
+      "sha256": "c34d11626f50c4881ee71467605c07a5fae018ce178a8c3e92a7fe44ee6b6ffa",
+      "notes": "Echo Combat (Quest)"
+    },
+    "quest/dev/content-xmas.zip": {
+      "sha256": "7795a305833ca099128ddf1d9c1d20c7f0a91fa66ca24efd3991b88b2f7da7a6",
+      "notes": "Christmas lobby (Quest), 1 December to 7 January"
+    },
+    "quest/dev/cosmetics.zip": {
+      "sha256": "d8f7be313c41df3aad1da0ea0620aa8a4330c1f78efbcea19db413beae969151",
+      "notes": "Cosmetics (Quest)"
+    },
+    "quest/dev/posters-xmas.zip": {
+      "sha256": "08b1588e6b915d712c40242775b73657419829f87164b2bb17a2c207977f9a05",
+      "notes": "Christmas lobby wall posters (Quest)"
+    },
+    "quest/dev/posters.zip": {
+      "sha256": "cd3e471343dc68f64e95ade1453709396deb28648c7a92345b703e10eaf99d26",
+      "notes": "Lobby posters (Quest)"
     }
   }
 }
