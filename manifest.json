@@ -26,7 +26,7 @@
       "notes": "Christmas lobby (PC): no empty draws (Radeon GPU hang)"
     },
     "pc/dev/cosmetics.zip": {
-      "sha256": "9d2c9413f1256e21025a269582d1016f5144ea3201208650cd1d12b1f1cc4f17",
+      "sha256": "e8deb783d8427af4bbf1d36c7895c38a469a2bdc6ae4efccd51ea27e0b69b8a9",
       "notes": "Cosmetics: Lone Echo chassis, item fixes, EML tags (PC)"
     },
     "pc/dev/posters.zip": {
@@ -46,7 +46,7 @@
       "notes": "Christmas lobby (Quest), 1 December to 7 January"
     },
     "quest/dev/cosmetics.zip": {
-      "sha256": "626e5c0db0e75565f7e4ce01eee23edd14b4fbd07dca5366416baf90ed5a0a65",
+      "sha256": "f78c0a9f619851a4a79a1b3aefefac718097c609a28ab900439956033ba538f1",
       "notes": "Cosmetics (Quest)"
     },
     "quest/dev/posters-xmas.zip": {
