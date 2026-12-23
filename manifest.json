@@ -38,7 +38,7 @@
       "notes": "Christmas lobby wall posters with frost (PC, runtime 0.10.9+; older builds skip it)"
     },
     "quest/dev/content-combat.zip": {
-      "sha256": "c34d11626f50c4881ee71467605c07a5fae018ce178a8c3e92a7fe44ee6b6ffa",
+      "sha256": "74e1e9f644e5f4eb587bc8eeb5d50cd41f15fca4878cab92423cda32e67335c7",
       "notes": "Echo Combat (Quest)"
     },
     "quest/dev/content-xmas.zip": {
@@ -50,7 +50,7 @@
       "notes": "Cosmetics (Quest)"
     },
     "quest/dev/posters-xmas.zip": {
-      "sha256": "08b1588e6b915d712c40242775b73657419829f87164b2bb17a2c207977f9a05",
+      "sha256": "b43e40acd288ae2e4ac8a929014538b9c0f09da1680e5727b466b7fe1aa8c9b7",
       "notes": "Christmas lobby wall posters (Quest)"
     },
     "quest/dev/posters.zip": {
