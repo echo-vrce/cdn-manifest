@@ -60,6 +60,46 @@
     "pc/base/BugSplat64.dll": {
       "sha256": "618e34d3bfde69846c0202d42951366bff5e03cd2885b6825f55e09fb2cf160b",
       "notes": "Stock BugSplat64"
+    },
+    "pc/prod/xmas.kfclvl": {
+      "sha256": "391ab7e9444c6109f0fb655a03d1a19d922f732c3755d43769c6e25afba21d04",
+      "notes": "1.0 release"
+    },
+    "pc/prod/cosmetics.zip": {
+      "sha256": "2aa391aaf379a718efb9aa1c4a57258519030cf5cd447414b8a9ee2de19609fd",
+      "notes": "1.0 release"
+    },
+    "pc/prod/xmas-arena-wing.kfclvl": {
+      "sha256": "062bc5f22942f92e9cee0abdade5e3947c1565cadb6d6b9d1dfb764a7668fd00",
+      "notes": "1.0 release"
+    },
+    "pc/prod/posters.zip": {
+      "sha256": "ece69520eae1cbb6415db0b5998e52d4c000fe3d7e81e4be71d2e4ec07bb9992",
+      "notes": "1.0 release"
+    },
+    "pc/prod/posters-xmas.zip": {
+      "sha256": "d82942f093b7f23c8ae8f4e923e248c3bfe7c0407a131fbfb214086f024cbcff",
+      "notes": "1.0 release"
+    },
+    "quest/prod/content-combat.zip": {
+      "sha256": "925b788c80eee776900873740741ce751579b6b819fffcdc8f4d2fea4314dba7",
+      "notes": "1.0 release"
+    },
+    "quest/prod/content-xmas.zip": {
+      "sha256": "509ee6206e77ddc101f967d47454e026e321e33e3d96017e9bc918a732c55128",
+      "notes": "1.0 release"
+    },
+    "quest/prod/cosmetics.zip": {
+      "sha256": "591b147503a85328fe16ba43ff14d62dd5fbfc168ea86da405e5f0877167f845",
+      "notes": "1.0 release"
+    },
+    "quest/prod/posters-xmas.zip": {
+      "sha256": "b43e40acd288ae2e4ac8a929014538b9c0f09da1680e5727b466b7fe1aa8c9b7",
+      "notes": "1.0 release"
+    },
+    "quest/prod/posters.zip": {
+      "sha256": "cd3e471343dc68f64e95ade1453709396deb28648c7a92345b703e10eaf99d26"
+      "notes": "1.0 release"
     }
   }
 }
