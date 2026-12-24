@@ -22,7 +22,7 @@
       "notes": "Christmas lobby, arena wing (PC)"
     },
     "pc/dev/xmas.kfclvl": {
-      "sha256": "928efddde9396182c6495c1dc7577e326a56e89371840c03f9fe0339af6bd61e",
+      "sha256": "391ab7e9444c6109f0fb655a03d1a19d922f732c3755d43769c6e25afba21d04",
       "notes": "Christmas lobby (PC): no empty draws (Radeon GPU hang)"
     },
     "pc/dev/cosmetics.zip": {
@@ -42,7 +42,7 @@
       "notes": "Echo Combat (Quest)"
     },
     "quest/dev/content-xmas.zip": {
-      "sha256": "3b409759ccdde7254b29548a4ac923bb5316d658cdd16f29c337a59f025a3b80",
+      "sha256": "509ee6206e77ddc101f967d47454e026e321e33e3d96017e9bc918a732c55128",
       "notes": "Christmas lobby (Quest), 1 December to 7 January"
     },
     "quest/dev/cosmetics.zip": {
