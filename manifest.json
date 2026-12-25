@@ -29,6 +29,10 @@
       "sha256": "2aa391aaf379a718efb9aa1c4a57258519030cf5cd447414b8a9ee2de19609fd",
       "notes": "Cosmetics: Lone Echo chassis, item fixes, EML tags (PC)"
     },
+    "pc/dev/cosmetic-tag.zip": {
+      "sha256": "16974a1c7b1511d303e7b2e2cb4f27066e352b9b2689807721dcd35c9c8584a4",
+      "notes": "Cosmetics: Tags only (PC)"
+    },
     "pc/dev/posters.zip": {
       "sha256": "ece69520eae1cbb6415db0b5998e52d4c000fe3d7e81e4be71d2e4ec07bb9992",
       "notes": "Lobby posters (PC): Echo Combat main poster on every lobby board"
@@ -48,6 +52,10 @@
     "quest/dev/cosmetics.zip": {
       "sha256": "591b147503a85328fe16ba43ff14d62dd5fbfc168ea86da405e5f0877167f845",
       "notes": "Cosmetics (Quest)"
+    },
+    "quest/dev/cosmetic-tag.zip": {
+      "sha256": "c7a18429751319adb18c0939104491953197780d741e30530c3e27117b0d87a6",
+      "notes": "Cosmetics for tags (Quest)"
     },
     "quest/dev/posters-xmas.zip": {
       "sha256": "b43e40acd288ae2e4ac8a929014538b9c0f09da1680e5727b466b7fe1aa8c9b7",
